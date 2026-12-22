@@ -1,103 +1,56 @@
 # TaskFlow Agile System
 
-Sistema de gerenciamento de tarefas desenvolvido utilizando conceitos de Engenharia de Software, metodologias ágeis e integração contínua.
+[![CI](https://github.com/devjorgeee/taskflow-agile-system/actions/workflows/ci.yml/badge.svg)](https://github.com/devjorgeee/taskflow-agile-system/actions/workflows/ci.yml)
 
-## Tecnologias utilizadas
+Projeto acadêmico em Python para praticar testes automatizados e integração contínua em um modelo simples de tarefas. Feito para a disciplina de Engenharia de Software.
 
-- Python
-- Pytest
-- GitHub Actions
-- GitHub Projects
+![Programa e teste automatizado em execução](testes.png)
 
-## Funcionalidades
+## O que já funciona
 
-- CRUD de tarefas
-- Testes automatizados
-- Integração contínua
-- Organização ágil com Kanban
+- Criação de tarefas com título, descrição, prioridade e status
+- Resumo da tarefa e mudança de status para "Concluída"
+- Teste automatizado com Pytest
+- Pipeline no GitHub Actions que roda os testes a cada push na branch `main`
+
+## Tecnologias
+
+Python, Pytest e GitHub Actions. O trabalho foi organizado com Kanban no GitHub Projects.
 
 ## Como executar
 
 ```bash
+git clone https://github.com/devjorgeee/taskflow-agile-system.git
+cd taskflow-agile-system
 pip install -r requirements.txt
 python src/app.py
+```
 
-## Objetivo do projeto
+Para rodar os testes:
 
-Auxiliar equipes ágeis no gerenciamento de tarefas.
+```bash
+pytest
+```
 
-## Metodologia Ágil
+## Mudança de escopo
 
-O projeto utiliza Kanban e práticas inspiradas em Scrum.
-test: melhoria na documentação dos testes
+A primeira versão só cadastrava tarefas simples. Durante o desenvolvimento, incluímos a prioridade (alta, média ou baixa) para facilitar a organização do trabalho.
 
-## Controle de Qualidade
+## Estrutura
 
-Os testes automatizados garantem maior confiabilidade ao sistema.
-ci: documentação da integração contínua
+```text
+src/task.py                 # classe Task
+src/app.py                  # exemplo de uso
+tests/test_task.py          # testes
+.github/workflows/ci.yml    # integração contínua
+```
 
-## Mudança de Escopo
+## Próximos passos
 
-Durante o desenvolvimento foi identificada a necessidade de implementar prioridade nas tarefas.
+- [ ] Listar, editar e excluir tarefas
+- [ ] Salvar as tarefas em um banco de dados
+- [ ] Testar a conclusão de tarefas e as prioridades inválidas
 
-Inicialmente o sistema apenas cadastrava tarefas simples, porém a equipe percebeu que seria importante classificar tarefas entre:
+## Autor
 
-- Alta
-- Média
-- Baixa
-
-Essa alteração melhorou a organização e o controle das atividades do sistema.
-
-## Estrutura do Projeto
-
-taskflow-agile-system/
-│
-├── src/
-├── tests/
-├── .github/workflows/
-├── README.md
-└── requirements.txt
-
-## Controle de Qualidade
-
-O projeto utiliza testes automatizados com Pytest e integração contínua utilizando GitHub Actions.
-
-Projeto desenvolvido para fins acadêmicos na disciplina de Engenharia de Software.
-
-## Objetivo Acadêmico
-
-Projeto desenvolvido para aplicação prática dos conceitos de Engenharia de Software.
-
-## Tecnologias
-
-- Python
-- Pytest
-- GitHub Actions
-
-## Controle de Qualidade
-
-O sistema utiliza testes automatizados para garantir estabilidade.
-
-## Integração Contínua
-
-O GitHub Actions executa testes automaticamente a cada push realizado.
-
-## Funcionalidades Futuras
-
-- Sistema de login
-- Dashboard administrativo
-- Banco de dados integrado
-
-## Repositório Público
-
-O projeto foi hospedado publicamente no GitHub para facilitar versionamento e colaboração.
-
-## Benefícios do Sistema
-
-- Melhor organização de tarefas
-- Maior controle do fluxo de trabalho
-- Facilidade de acompanhamento das atividades
-
-## Considerações Finais
-
-O projeto permitiu aplicar conceitos de Engenharia de Software, metodologias ágeis, testes automatizados e integração contínua de forma prática.
+Jorge Lucas Cruz · [LinkedIn](https://www.linkedin.com/in/jorgelucas22/) · [Portfólio](https://jorge-portfolio-six.vercel.app) · [GitHub](https://github.com/devjorgeee)
